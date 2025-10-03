@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DF Holding — Informatique</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container bar">
+        <a class="brand" href="index.html"><span class="logo"></span><span class="name">DF Holding</span></a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="index.html">Accueil</a>
+          <a href="btp.html">BTP</a>
+          <a href="informatique.html" aria-current="page">Informatique</a>
+          <a href="import-export.html">Import-Export</a>
+          <a href="carrieres.html">Carrières</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <div class="search"><input id="search-input" type="search" placeholder="Rechercher..." /><div class="search-results"></div></div>
+          <button class="lang-toggle" type="button">FR</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="domain-hero" style="background-image:url('assets/informatique.png')">
+      <div class="container"><h1>Informatique</h1></div>
+    </section>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h2>Nos activités</h2>
+          <p class="muted">Vente de matériel, infographie, développement, maintenance et support.</p>
+        </div>
+      </section>
+
+      <section class="container cards">
+        <article class="card">
+          <div class="media" style="background-image:url('assets/infographie.png')"></div>
+          <div class="content">
+            <h3>Infographie</h3>
+            <p>Designs percutants pour supports print et digitaux.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media" style="background-image:url('assets/carte de visite.png')"></div>
+          <div class="content">
+            <h3>Cartes et badges</h3>
+            <p>Identités professionnelles sur mesure.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media" style="background-image:url('assets/informatique.png')"></div>
+          <div class="content">
+            <h3>Matériel</h3>
+            <p>Ordinateurs, périphériques et accessoires.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Support technique</h2>
+          <form class="form" data-success="Merci ! Nous reviendrons vers vous rapidement.">
+            <div class="row">
+              <div>
+                <label for="s-name">Nom</label>
+                <input id="s-name" type="text" required />
+              </div>
+              <div>
+                <label for="s-email">Email</label>
+                <input id="s-email" type="email" required />
+              </div>
+            </div>
+            <div>
+              <label for="s-message">Votre demande</label>
+              <textarea id="s-message" required></textarea>
+            </div>
+            <button class="btn" type="submit">Envoyer</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container">© 2025 DF Holding</div></footer>
+
+    <script src="/i18n.js"></script>
+    <script src="/search.js"></script>
+    <script src="/main.js"></script>
+  </body>
+  </html>
+

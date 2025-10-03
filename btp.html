@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DF Holding — BTP</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container bar">
+        <a class="brand" href="index.html"><span class="logo"></span><span class="name">DF Holding</span></a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="index.html">Accueil</a>
+          <a href="btp.html" aria-current="page">BTP</a>
+          <a href="informatique.html">Informatique</a>
+          <a href="import-export.html">Import-Export</a>
+          <a href="carrieres.html">Carrières</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <div class="search"><input id="search-input" type="search" placeholder="Rechercher..." /><div class="search-results"></div></div>
+          <button class="lang-toggle" type="button">FR</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="domain-hero" style="background-image:url('assets/construction.jpg')">
+      <div class="container">
+        <h1>BTP</h1>
+      </div>
+    </section>
+
+    <main class="container section">
+      <h2>Services</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="media" style="background-image:url('assets/maconnerie.png')"></div>
+          <div class="content">
+            <h3>Construction & Rénovation</h3>
+            <p>Maisons, bâtiments tertiaires, rénovation lourde et légère.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="media" style="background-image:url('assets/papier-mural.jpg')"></div>
+          <div class="content">
+            <h3>Finitions</h3>
+            <p>Peinture, papier peint, carrelage et revêtements.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="media" style="background-image:url('assets/Logistique et Transport.jpg')"></div>
+          <div class="content">
+            <h3>Génie Civil</h3>
+            <p>Ouvrages, VRD, structures métal/béton, pilotage de projets.</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <h2>Projets réalisés</h2>
+        <div class="grid-2">
+          <div class="card">
+            <div class="media" style="background-image:url('assets/construction.jpg')"></div>
+            <div class="content">
+              <h3>Immeuble résidentiel</h3>
+              <p>120 logements livrés clé en main avec normes HQE.</p>
+            </div>
+          </div>
+          <div class="card">
+          <div class="media" style="background-image:url('assets/carrelage1.png')"></div>
+            <div class="content">
+              <h3>Rénovation bureau</h3>
+              <p>Plateau de 1 000 m² rénové en site occupé.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Demande de devis</h2>
+        <form class="form" data-success="Merci ! Votre demande a été transmise.">
+          <div class="row">
+            <div>
+              <label for="d-name">Nom</label>
+              <input id="d-name" type="text" required />
+            </div>
+            <div>
+              <label for="d-email">Email</label>
+              <input id="d-email" type="email" required />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="d-phone">Téléphone</label>
+              <input id="d-phone" type="tel" />
+            </div>
+            <div>
+              <label for="d-service">Service</label>
+              <select id="d-service">
+                <option>Construction</option>
+                <option>Rénovation</option>
+                <option>Génie Civil</option>
+                <option>Autre</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="d-message">Détails du projet</label>
+            <textarea id="d-message"></textarea>
+          </div>
+          <button class="btn" type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2025 DF Holding</div>
+    </footer>
+
+    <script src="/i18n.js"></script>
+    <script src="/search.js"></script>
+    <script src="/main.js"></script>
+  </body>
+  </html>
+
