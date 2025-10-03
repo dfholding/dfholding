@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DF Holding — Accueil</title>
+    <meta name="description" content="DF Holding: BTP, Informatique, Import-Export." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container bar">
+        <a class="brand" href="index.html" aria-label="DF Holding home">
+          <span class="logo" aria-hidden="true"></span>
+          <span class="name">DF Holding</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a>
+          <a href="btp.html" data-i18n="nav.btp">BTP</a>
+          <a href="informatique.html" data-i18n="nav.it">Informatique</a>
+          <a href="import-export.html" data-i18n="nav.trade">Import-Export</a>
+          <a href="carrieres.html" data-i18n="nav.careers">Carrières</a>
+          <a href="blog.html" data-i18n="nav.blog">Blog / Actualités</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <div class="search" role="search">
+            <label for="search-input" class="sr-only">Recherche</label>
+            <input id="search-input" type="search" placeholder="Rechercher..." />
+            <div class="search-results" aria-live="polite"></div>
+          </div>
+          <button class="lang-toggle" type="button">FR</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container wrap">
+          <div>
+            <h1 data-i18n="home.title">DF Holding — Trois pôles. Une vision.</h1>
+            <p class="lead" data-i18n="home.lead">BTP, Informatique et Import-Export au service de vos projets.</p>
+            <a class="cta" href="#divisions" data-i18n="home.explore">Découvrir nos pôles</a>
+          </div>
+          <div class="image">
+            <img src="assets/construction.jpg" alt="Illustration des activités de DF Holding" />
+          </div>
+        </div>
+      </section>
+
+      <section id="divisions" class="container cards">
+        <article class="card" aria-labelledby="card-btp-title">
+          <div class="media" style="background-image:url('assets/construction.jpg')"></div>
+          <div class="content">
+            <h3 id="card-btp-title" data-i18n="home.btpCardTitle">BTP</h3>
+            <p data-i18n="home.btpCardText">Construction, rénovation, génie civil et plus.</p>
+            <a class="more" href="btp.html">En savoir plus</a>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-it-title">
+          <div class="media" style="background-image:url('assets/informatique.png')"></div>
+          <div class="content">
+            <h3 id="card-it-title" data-i18n="home.itCardTitle">Informatique</h3>
+            <p data-i18n="home.itCardText">Développement, maintenance, matériel et infographie.</p>
+            <a class="more" href="informatique.html">En savoir plus</a>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-trade-title">
+          <div class="media" style="background-image:url('assets/exportation.jpg')"></div>
+          <div class="content">
+            <h3 id="card-trade-title" data-i18n="home.tradeCardTitle">Import-Export</h3>
+            <p data-i18n="home.tradeCardText">Catalogue de produits, logistique et procédures.</p>
+            <a class="more" href="import-export.html">En savoir plus</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 data-i18n="home.aboutTitle">À propos</h2>
+          <p class="muted" data-i18n="home.aboutText">DF Holding accompagne entreprises et particuliers avec des solutions fiables et durables.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <a class="cta" href="contact.html" data-i18n="home.contactCta">Parler à un expert</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container cols">
+        <div>
+          <strong>DF Holding</strong>
+          <p class="muted">BTP, Informatique, Import-Export</p>
+        </div>
+        <div>
+          <p><a href="carrieres.html">Carrières</a></p>
+          <p><a href="blog.html">Blog</a></p>
+        </div>
+        <div>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+      </div>
+      <div class="container copyright">© 2025 DF Holding. Tous droits réservés.</div>
+    </footer>
+
+    <script src="/i18n.js"></script>
+    <script src="/search.js"></script>
+    <script src="/main.js"></script>
+  </body>
+  </html>
+
